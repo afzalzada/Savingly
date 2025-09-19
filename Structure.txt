@@ -1,0 +1,10 @@
+savingly/
+├── public/
+│   └── index.html
+├── src/
+│   ├── App.jsx              ← UPDATED WITH BIOMETRIC LOGIN
+│   ├── index.css
+│   └── index.js
+├── tailwind.config.js
+├── package.json
+└── README.md (instructions)
